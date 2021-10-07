@@ -1,5 +1,5 @@
 # Welcome to the TitanTalks wiki!
-![](https://miro.medium.com/max/585/1*EaAW2K71O5o3zSXX1Wel7Q.png)
+![](https://github.com/NLTN/TitanTalks/blob/main/app-diagram.png?raw=true)
 ## Folder Structure for this project
 mobileapp/<br/>
 &emsp;|____ assets/: Static files like images, logo, icons, and fonts.<br/>
