@@ -2,7 +2,7 @@
 ![](https://github.com/NLTN/Assets/blob/main/TitanTalks/NavigationFlows.png?raw=true)
 
 ## Frontend - Backend Connection
-![](https://github.com/NLTN/TitanTalks/blob/main/app-diagram-2.png?raw=true)
+![](https://github.com/NLTN/Assets/blob/main/TitanTalks/fontend_backend.png?raw=true)
 
 ## Folder Structures
 mobileapp/<br/>
