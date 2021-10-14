@@ -1,6 +1,11 @@
 # Welcome to the TitanTalks wiki!
+## Navigation Flows
+![](https://github.com/NLTN/titan-talks/blob/main/NavigationFlows.png?raw=true?raw=true)
+
+## Frontend - Backend Connection
 ![](https://github.com/NLTN/TitanTalks/blob/main/app-diagram-2.png?raw=true)
-## Folder Structure for this project
+
+## Folder Structures
 mobileapp/<br/>
 &emsp;|____ assets/: Static files like images, logo, icons, and fonts.<br/>
 &emsp;|____ components/: Reusable and UI components such as TabBar, Custom Button, SlideView, etc.<br/>
