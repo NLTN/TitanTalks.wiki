@@ -1,6 +1,5 @@
-# Welcome to the TitanTalks wiki!
 ## Navigation Flows
-![](https://github.com/NLTN/titan-talks/blob/main/NavigationFlows.png?raw=true?raw=true)
+![](https://github.com/NLTN/Assets/blob/main/TitanTalks/NavigationFlows.png?raw=true)
 
 ## Frontend - Backend Connection
 ![](https://github.com/NLTN/TitanTalks/blob/main/app-diagram-2.png?raw=true)
