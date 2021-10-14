@@ -1,7 +1,7 @@
 ## Navigation Flows
 ![](https://github.com/NLTN/Assets/blob/main/TitanTalks/NavigationFlows.png?raw=true)
 
-## Frontend - Backend Connection
+## Frontend & Backend Communication
 ![](https://github.com/NLTN/Assets/blob/main/TitanTalks/fontend_backend.png?raw=true)
 
 ## Folder Structures
