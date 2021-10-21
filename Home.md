@@ -1,5 +1,5 @@
-## Navigation Flows
-![](https://github.com/NLTN/Assets/blob/main/TitanTalks/NavigationFlows.png?raw=true)
+## Navigation Flow
+![](https://github.com/NLTN/Assets/blob/main/TitanTalks/diagrams/sprint1-navigation-flow.png?raw=true)
 
 ## Frontend & Backend Communication
 ![](https://github.com/NLTN/Assets/blob/main/TitanTalks/fontend_backend.png?raw=true)
